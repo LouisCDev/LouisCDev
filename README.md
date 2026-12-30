@@ -1,0 +1,210 @@
+<div align="center">
+
+
+# ⚡ Louis L.
+
+### ⚙️ DevOps and Full-Stack Engineer
+
+**Active Secret clearance · Open to new roles**
+
+<p>
+  <a href="https://www.linkedin.com/in/louislee18/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=0453d6&color=0453d6" alt="LinkedIn" /></a>
+  <a href="https://louisl.dev"><img src="https://img.shields.io/badge/Portfolio-0453d6?style=for-the-badge" alt="Portfolio website" /></a>
+  <a href="mailto:louisclee18@gmail.com"><img src="https://img.shields.io/badge/Email-0453d6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
+
+---
+
+## 📖 From Code to Cloud
+
+I build web applications and APIs, then automate how they ship and run: CI/CD pipelines, Terraform on **AWS**, monitoring and troubleshooting down to the hardware. When something breaks, I follow the evidence (logs, service events, telemetry) until I find the actual cause.
+
+---
+
+## 💼 Experience
+
+- **Data Center Technician III**, Amazon Web Services: production cloud infrastructure and operational automation
+- **Software Development Engineer (Contract)**, 18 Acres: React, TypeScript, PHP, MySQL, REST APIs, application security
+- **Systems Engineer**, Cloudflare: DNS, TLS, HTTP and traffic troubleshooting
+- **Full Stack Engineer**, HSOC Cyber: certificate-verification platform with PHP, MySQL and an HTML front end
+- **Founder and Full Stack Engineer**, Norvessa: web platforms, hosting and client delivery
+- **Customer Engineer I**, DALY Computers: deployments for commercial and government customers
+- **Instructor and Lead System Administrator**, Future Kings STEM Academy: Active Directory, SCCM, virtualization
+- **Security Assessor Intern**, MITRE: incident response and documentation
+
+---
+
+## 🚀 What I Build
+
+- **🖥️ Frontends:** responsive web apps and dashboards with React, JavaScript, HTML5 and CSS.
+- **🧩 Backends and APIs:** REST APIs, webhooks, authentication and real-time services in Python, Go, PHP, C# and JavaScript.
+- **⚡ Systems and performance:** tools, services and game development in C, C++, C# and Rust.
+- **🗄️ Data:** relational, NoSQL and caching layers with MySQL, MongoDB, DynamoDB and Redis.
+- **☁️ Cloud and containers:** containerised applications on AWS with load balancing, CDN, DNS and private networking.
+- **📜 Infrastructure as Code:** networking, compute, data, IAM and alarms in Terraform, with remote state.
+- **🔐 Security by default:** private subnets, least-privilege access, managed secrets and keyless deployments.
+
+### 🔄 The Full CI/CD Lifecycle
+
+| Stage | What happens |
+| --- | --- |
+| **Plan and code** | Git workflows, branches and pull requests |
+| **Build** | Compile, package and containerise |
+| **Test** | Unit and integration tests, linting and configuration validation |
+| **Secure** | Dependency and image scanning, secrets kept out of code |
+| **Release** | Versioned, immutable artifacts in a registry |
+| **Deploy** | Automated rollouts with health checks and rollback |
+| **Operate and monitor** | Logs, metrics, alarms and troubleshooting, fed back into the next change |
+
+---
+
+## 🌟 Featured Projects
+
+### [Join Watch: real-time Discord member screening](https://github.com/LouisCDev/DiscordCICD)
+
+A bot scores every new member, and a React panel shows them live so moderators can act in one click.
+
+<a href="https://github.com/LouisCDev/DiscordCICD">
+  <img src="https://raw.githubusercontent.com/LouisCDev/DiscordCICD/main/docs/images/architecture.png" alt="Join Watch AWS architecture" width="100%" />
+</a>
+
+[Code](https://github.com/LouisCDev/DiscordCICD) · [Simulation](https://louiscdev.github.io/DiscordCICD/demo/) · [Architecture](https://github.com/LouisCDev/DiscordCICD/blob/main/docs/ARCHITECTURE.md)
+
+---
+
+### [Pulse: serverless uptime and SLO monitor](https://github.com/LouisCDev/pulse-monitor)
+
+A Lambda function checks my sites every 5 minutes, tracks 30-day availability against a 99.9% SLO and publishes a public status page.
+
+<a href="https://louisl.dev/pulse">
+  <img src="https://louisl.dev/assets/img/projects/cover-pulse.png?v=5" alt="Pulse: Scheduler, Lambda, DynamoDB and alerts" width="100%" />
+</a>
+
+[Live status](https://louisl.dev/status) · [Code](https://github.com/LouisCDev/pulse-monitor) · [Case study](https://louisl.dev/pulse)
+
+---
+
+### [Secure static delivery: the platform behind louisl.dev](https://github.com/LouisCDev/portfolio-infrastructure)
+
+A private S3 bucket behind CloudFront with Origin Access Control and WAF, managed in Terraform.
+
+[Code](https://github.com/LouisCDev/portfolio-infrastructure) · [Case study](https://louisl.dev/aws-s3-portfolio)
+
+---
+
+### [Enterprise Certificate Verification Platform](https://louisl.dev/certificate-sql-verification)
+
+A full stack system that validates issued certifications through secure verification links. I designed it and built the backend.
+
+- **Stack:** PHP, MySQL, REST APIs, webhooks
+- **Highlights:** real-time certificate lookup, server-side validation and access checks, automated updates through webhooks
+- **Problem solved:** a `NOT EXISTS` condition was filtering out valid records, and replacing it with direct `WHERE` logic fixed it
+
+[Read the case study](https://louisl.dev/certificate-sql-verification)
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud and Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/ECS%20Fargate-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white" alt="ECS Fargate" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/CDN-4B5563?style=for-the-badge" alt="CDN" />
+  <img src="https://img.shields.io/badge/DNS-4B5563?style=for-the-badge" alt="DNS" />
+  <img src="https://img.shields.io/badge/Data%20Center%20Operations-4B5563?style=for-the-badge" alt="Data Center Operations" />
+</p>
+
+### ⚙️ DevOps and Automation
+<p>
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Infrastructure%20Automation-4B5563?style=for-the-badge" alt="Infrastructure Automation" />
+  <img src="https://img.shields.io/badge/Scripting-4B5563?style=for-the-badge" alt="Scripting" />
+  <img src="https://img.shields.io/badge/Log%20Analysis-4B5563?style=for-the-badge" alt="Log Analysis" />
+</p>
+
+### 🐧 Systems and Networking
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/MECM%20and%20WDS-0078D4?style=for-the-badge" alt="MECM and WDS" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/Network%20Architecture-4B5563?style=for-the-badge" alt="Network Architecture" />
+</p>
+
+### 🔐 Security
+<p>
+  <img src="https://img.shields.io/badge/Application%20Security-B91C1C?style=for-the-badge" alt="Application Security" />
+  <img src="https://img.shields.io/badge/Network%20Security-B91C1C?style=for-the-badge" alt="Network Security" />
+  <img src="https://img.shields.io/badge/IAM%20and%20Least%20Privilege-B91C1C?style=for-the-badge" alt="IAM and Least Privilege" />
+  <img src="https://img.shields.io/badge/Authentication%20Protocols-B91C1C?style=for-the-badge" alt="Authentication Protocols" />
+  <img src="https://img.shields.io/badge/SIEM-B91C1C?style=for-the-badge" alt="SIEM" />
+  <img src="https://img.shields.io/badge/Incident%20Response-B91C1C?style=for-the-badge" alt="Incident Response" />
+</p>
+
+### 💻 Full Stack
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/REST%20APIs-4B5563?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Webhooks-4B5563?style=for-the-badge" alt="Webhooks" />
+</p>
+
+### 🗄️ Data
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
+</p>
+
+---
+
+## 🏅 Certifications and Badges
+
+- **AWS Well-Architected Proficient**, Amazon Web Services (Aug 2026)
+- **AWS Knowledge: Networking Core**, Amazon Web Services (Aug 2026)
+- **AWS Knowledge: Amazon Q Developer Fundamentals**, Amazon Web Services (Oct 2026)
+- **AWS Databricks Platform Architect**, Databricks (Aug 2026)
+- **Unity Certified Associate: Game Developer**, Unity
+
+---
+
+## 📈 Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=LouisCDev&theme=default&ring=0453d6&fire=7f0055&currStreakLabel=0453d6&hide_border=true" alt="GitHub streak" />
+</div>
+
+---
+
+## 📡 Get in Touch
+
+<div align="center">
+  <a href="mailto:louisclee18@gmail.com"><img src="https://img.shields.io/badge/Email-0453d6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/louislee18/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=0453d6&color=0453d6" alt="LinkedIn" /></a>
+  <a href="https://louisl.dev"><img src="https://img.shields.io/badge/Portfolio-0453d6?style=for-the-badge" alt="Portfolio website" /></a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=LouisCDev&color=0453d6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</div>
