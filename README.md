@@ -28,7 +28,7 @@ I build web applications and APIs, then automate how they ship and run: CI/CD pi
 - **Data Center Technician III**, Amazon Web Services: production cloud infrastructure and operational automation
 - **Software Development Engineer (Contract)**, 18 Acres: primary developer for a client website and portal (React, TypeScript, PHP, MySQL, REST APIs, GitLab pipelines)
 - **Systems Engineer**, Cloudflare: DNS and DNSSEC, HTTP delivery, caching and TLS certificate troubleshooting
-- **Full Stack Engineer**, HSOC Cyber: certificate-verification platform with PHP, MySQL and an HTML front end
+- **Full Stack Engineer**, HSOC Cyber: on-premises full-stack environment, web applications and certificate verification (HTML5, JavaScript, PHP, MySQL)
 - **Founder and Full Stack Engineer**, Norvessa: web platforms, hosting and client delivery
 - **Customer Engineer I**, DALY Computers: deployments for commercial and government customers
 - **Instructor and Lead System Administrator**, Future Kings STEM Academy: virtualization, containers, SCCM deployment automation, Active Directory
