@@ -106,6 +106,30 @@ A read-only CLI and weekly Lambda that reports missing MFA, open admin ports, pu
 
 ---
 
+### [Switchback: releases that undo themselves](https://github.com/LouisCDev/switchback)
+
+Canary releases for Lambda: smoke test, 10% of traffic, then promote or roll back. Step Functions, Terraform and GitHub OIDC.
+
+[Code](https://github.com/LouisCDev/switchback) · [Case study](https://louisl.dev/switchback)
+
+---
+
+### [Driftwatch: catch changes made by hand](https://github.com/LouisCDev/driftwatch)
+
+Daily CloudFormation drift detection that emails exactly which properties differ.
+
+[Code](https://github.com/LouisCDev/driftwatch) · [Case study](https://louisl.dev/driftwatch)
+
+---
+
+### [Nightshift: switch idle environments off](https://github.com/LouisCDev/nightshift)
+
+Scales tagged ECS services to zero on weekday evenings and restores them in the morning.
+
+[Code](https://github.com/LouisCDev/nightshift) · [Case study](https://louisl.dev/nightshift)
+
+---
+
 ### [Envctl: a temporary environment for every pull request](https://github.com/LouisCDev/envctl)
 
 Step Functions creates a CloudFormation stack per pull request or CLI request, then deletes it when the time limit passes or the pull request closes. Terraform, GitHub OIDC and permissions boundaries.
