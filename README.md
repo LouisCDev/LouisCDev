@@ -29,7 +29,7 @@ I build web applications and APIs, then automate how they ship and run: CI/CD pi
 - **Software Development Engineer (Contract)**, 18 Acres: primary developer for a client website and portal (React, TypeScript, PHP, MySQL, REST APIs, GitLab pipelines)
 - **Systems Engineer**, Cloudflare: DNS and DNSSEC, HTTP delivery, caching and TLS certificate troubleshooting
 - **Full Stack Engineer**, HSOC Cyber: on-premises full-stack environment, web applications and certificate verification (HTML5, JavaScript, PHP, MySQL)
-- **Founder and Full Stack Engineer**, Norvessa: software company building web applications and web solutions, from requirements to deployment
+- **Founder and Full Stack Engineer**, Norvessa (2020 to 2026): software company building web applications and web solutions, from requirements to deployment
 - **Customer Engineer I**, DALY Computers: deployments for commercial and government customers
 - **Instructor and Lead System Administrator**, Future Kings STEM Academy: virtualization, containers, SCCM deployment automation, Active Directory
 - **Security Assessor Intern**, MITRE: incident response and documentation
@@ -83,6 +83,26 @@ A Lambda function checks my sites every 5 minutes, tracks 30-day availability ag
 </a>
 
 [Live status](https://louisl.dev/status) · [Code](https://github.com/LouisCDev/pulse-monitor) · [Case study](https://louisl.dev/pulse)
+
+---
+
+### [Relay: event delivery that survives failures](https://github.com/LouisCDev/relay)
+
+Events are queued, retried with exponential backoff, dead-lettered when they cannot be delivered, and never processed twice. Lambda, SQS, DynamoDB and Terraform.
+
+<a href="https://louisl.dev/relay-demo">
+  <img src="https://louisl.dev/assets/img/projects/cover-relay.png" alt="Relay demo showing retries and a dead-lettered event" width="100%" />
+</a>
+
+[Live demo](https://louisl.dev/relay-demo) · [Code](https://github.com/LouisCDev/relay) · [Case study](https://louisl.dev/relay)
+
+---
+
+### [AWS Sweep: account security and cost checks](https://github.com/LouisCDev/aws-sweep)
+
+A read-only CLI and weekly Lambda that reports missing MFA, open admin ports, public access settings, old keys and unused resources.
+
+[Code](https://github.com/LouisCDev/aws-sweep) · [Case study](https://louisl.dev/aws-sweep)
 
 ---
 
