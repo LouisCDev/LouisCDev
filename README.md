@@ -106,6 +106,22 @@ A read-only CLI and weekly Lambda that reports missing MFA, open admin ports, pu
 
 ---
 
+### [Envctl: a temporary environment for every pull request](https://github.com/LouisCDev/envctl)
+
+Step Functions creates a CloudFormation stack per pull request or CLI request, then deletes it when the time limit passes or the pull request closes. Terraform, GitHub OIDC and permissions boundaries.
+
+[Code](https://github.com/LouisCDev/envctl) · [Case study](https://louisl.dev/envctl)
+
+---
+
+### [Launchpad: dev, staging and prod on ECS Fargate](https://github.com/LouisCDev/launchpad)
+
+One image promoted by digest through three environments, with approvals and automatic rollback. Designed and validated, not deployed, because load balancers bill by the hour.
+
+[Code](https://github.com/LouisCDev/launchpad) · [Case study](https://louisl.dev/launchpad)
+
+---
+
 ### [Secure static delivery: the platform behind louisl.dev](https://github.com/LouisCDev/portfolio-infrastructure)
 
 A private S3 bucket behind CloudFront with Origin Access Control and WAF, managed in Terraform.
