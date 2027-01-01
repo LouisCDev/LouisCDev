@@ -170,26 +170,6 @@ One image promoted by digest through three environments, with approvals and auto
 
 ---
 
-### [Secure static delivery: the platform behind louisl.dev](https://github.com/LouisCDev/portfolio-infrastructure)
-
-A private S3 bucket behind CloudFront with Origin Access Control and WAF, managed in Terraform.
-
-[Code](https://github.com/LouisCDev/portfolio-infrastructure) · [Case study](https://louisl.dev/aws-s3-portfolio)
-
----
-
-### [Enterprise Certificate Verification Platform](https://louisl.dev/certificate-sql-verification)
-
-A full stack system that validates issued certifications through secure verification links. I designed it and built the backend.
-
-- **Stack:** PHP, MySQL, REST APIs, webhooks
-- **Highlights:** real-time certificate lookup, server-side validation and access checks, automated updates through webhooks
-- **Problem solved:** a `NOT EXISTS` condition was filtering out valid records, and replacing it with direct `WHERE` logic fixed it
-
-[Read the case study](https://louisl.dev/certificate-sql-verification)
-
----
-
 ## 🛠️ Tech Stack
 
 ### ☁️ Cloud and Infrastructure
