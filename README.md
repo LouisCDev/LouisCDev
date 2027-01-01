@@ -17,17 +17,9 @@
 
 ---
 
-## 👋 In 30 seconds
+Cloud Infrastructure & DevOps Engineer with hands-on experience supporting production infrastructure and building cloud applications. Experienced with AWS, Terraform, Docker, CI/CD, Linux, and full-stack development.
 
-- **What I do:** build software, then automate how it gets released and keep it running in the cloud.
-- **Looking for:** cloud infrastructure and DevOps roles, DC/Maryland/Virginia or remote.
-- **Proof:** [live status page](https://louisl.dev/status) · [project case studies](https://louisl.dev/all-projects) · [resume](https://louisl.dev/louisl-cv.pdf)
-
----
-
-## 📖 From Code to Cloud
-
-I build web applications and APIs, then automate how they ship and run: CI/CD pipelines, Terraform on **AWS**, monitoring and troubleshooting down to the hardware. When something breaks, I follow the evidence (logs, service events, telemetry) until I find the actual cause.
+**Looking for** cloud infrastructure and DevOps roles, DC/Maryland/Virginia or remote · [Live status page](https://louisl.dev/status) · [Case studies](https://louisl.dev/all-projects) · [Resume](https://louisl.dev/louisl-cv.pdf)
 
 ---
 
@@ -51,8 +43,8 @@ I build web applications and APIs, then automate how they ship and run: CI/CD pi
 - **⚡ Systems and performance:** tools, services and game development in C, C++, C# and Rust.
 - **🗄️ Data:** relational, NoSQL and caching layers with MySQL, MongoDB, DynamoDB and Redis.
 - **☁️ Cloud and containers:** containerised applications on AWS with load balancing, CDN, DNS and private networking.
-- **📜 Infrastructure as Code:** networking, compute, data, IAM and alarms in Terraform, with remote state.
-- **🔐 Security by default:** private subnets, least-privilege access, managed secrets and keyless deployments.
+- **📜 Infrastructure as Code:** networking, compute, data, IAM and alarms in Terraform.
+- **🔐 Security:** least-privilege IAM, managed secrets and OIDC deployments instead of stored keys.
 
 ### 🔄 The Full CI/CD Lifecycle
 
@@ -70,19 +62,9 @@ I build web applications and APIs, then automate how they ship and run: CI/CD pi
 
 ## 🌟 Featured Projects
 
-### [Join Watch: real-time Discord member screening](https://github.com/LouisCDev/DiscordCICD)
-
-A bot scores every new member, and a React panel shows them live so moderators can act in one click.
-
-<a href="https://github.com/LouisCDev/DiscordCICD">
-  <img src="https://raw.githubusercontent.com/LouisCDev/DiscordCICD/main/docs/images/architecture.png" alt="Join Watch AWS architecture" width="100%" />
-</a>
-
-[Code](https://github.com/LouisCDev/DiscordCICD) · [Simulation](https://louiscdev.github.io/DiscordCICD/demo/) · [Architecture](https://github.com/LouisCDev/DiscordCICD/blob/main/docs/ARCHITECTURE.md)
-
----
-
 ### [Pulse: serverless uptime and SLO monitor](https://github.com/LouisCDev/pulse-monitor)
+
+> **Status:** Deployed and running.
 
 A Lambda function checks my sites every 5 minutes, tracks 30-day availability against a 99.9% SLO and publishes a public status page.
 
@@ -96,7 +78,9 @@ A Lambda function checks my sites every 5 minutes, tracks 30-day availability ag
 
 ### [Relay: event delivery that survives failures](https://github.com/LouisCDev/relay)
 
-Events are queued, retried with exponential backoff, dead-lettered when they cannot be delivered, and never processed twice. Lambda, SQS, DynamoDB and Terraform.
+> **Status:** Deployed and running.
+
+Events are queued, retried with exponential backoff, dead-lettered when they cannot be delivered, and processed idempotently, so a redelivery does not repeat finished work. Lambda, SQS, DynamoDB and Terraform.
 
 <a href="https://louisl.dev/relay-demo">
   <img src="https://louisl.dev/assets/img/projects/cover-relay-v2.png" alt="Relay demo showing retries and a dead-lettered event" width="100%" />
@@ -106,21 +90,35 @@ Events are queued, retried with exponential backoff, dead-lettered when they can
 
 ---
 
+### [Join Watch: real-time Discord member screening](https://github.com/LouisCDev/DiscordCICD)
+
+> **Status:** Previously deployed to AWS; infrastructure currently shut down. The simulation runs in the browser.
+
+A bot scores every new member, and a React panel shows them live so moderators can act in one click.
+
+<a href="https://github.com/LouisCDev/DiscordCICD">
+  <img src="https://raw.githubusercontent.com/LouisCDev/DiscordCICD/main/docs/images/architecture.png" alt="Join Watch AWS architecture" width="100%" />
+</a>
+
+[Code](https://github.com/LouisCDev/DiscordCICD) · [Simulation](https://louiscdev.github.io/DiscordCICD/demo/) · [Architecture](https://github.com/LouisCDev/DiscordCICD/blob/main/docs/ARCHITECTURE.md)
+
+---
+
 ### More projects
 
-| Project | In plain English | Built with |
-| --- | --- | --- |
-| [AWS Sweep](https://github.com/LouisCDev/aws-sweep) | Checks an AWS account for risky settings and forgotten resources that cost money. | Node.js, Lambda, IAM |
-| [Citadel](https://github.com/LouisCDev/citadel) | A help desk web app with the security, scaling and monitoring a large company expects. | EC2, Ansible, Jenkins, Prometheus (not deployed) |
-| [Armada](https://github.com/LouisCDev/armada) | An ordering system split into small services that scale and stay isolated from each other. | EKS, Helm, Jenkins, Grafana (not deployed) |
-| [Keyturn](https://github.com/LouisCDev/keyturn) | Changes a secret API key on a schedule without breaking anyone who uses it. | Step Functions, Parameter Store |
-| [Doorstop](https://github.com/LouisCDev/doorstop) | Finds remote login ports left open to the whole internet and closes them. | Lambda, EventBridge, EC2 |
-| [Signoff](https://github.com/LouisCDev/signoff) | Holds an infrastructure change until a person approves it. | Step Functions, Lambda |
-| [Switchback](https://github.com/LouisCDev/switchback) | Tries a new release on 10% of traffic and undoes it automatically if it fails. | Step Functions, Lambda, GitHub Actions |
-| [Driftwatch](https://github.com/LouisCDev/driftwatch) | Reports each morning when someone has changed cloud settings by hand. | CloudFormation, Lambda, SNS |
-| [Nightshift](https://github.com/LouisCDev/nightshift) | Switches idle test environments off at night to save money. | ECS, EventBridge, Lambda |
-| [Envctl](https://github.com/LouisCDev/envctl) | Gives every pull request its own temporary copy of the app, then deletes it. | Step Functions, CloudFormation |
-| [Launchpad](https://github.com/LouisCDev/launchpad) | Designed to move one tested build through dev, staging and production, rolling back on failure. | ECS Fargate, ALB, Terraform (not deployed) |
+| Project | In plain English | Built with | Status |
+| --- | --- | --- | --- |
+| [AWS Sweep](https://github.com/LouisCDev/aws-sweep) | Checks an AWS account for risky settings and forgotten resources that cost money. | Node.js, Lambda, IAM | Deployed |
+| [Citadel](https://github.com/LouisCDev/citadel) | A help desk web app with the security, scaling and monitoring a large company expects. | EC2, Ansible, Jenkins, Prometheus | Validated in CI, not deployed |
+| [Armada](https://github.com/LouisCDev/armada) | An ordering system split into small services that scale and stay isolated from each other. | EKS, Helm, Jenkins, Grafana | Validated in CI, not deployed |
+| [Keyturn](https://github.com/LouisCDev/keyturn) | Changes a secret API key on a schedule without breaking anyone who uses it. | Step Functions, Parameter Store | Deployed |
+| [Doorstop](https://github.com/LouisCDev/doorstop) | Finds remote login ports left open to the whole internet and closes them. | Lambda, EventBridge, EC2 | Deployed |
+| [Signoff](https://github.com/LouisCDev/signoff) | Holds an infrastructure change until a person approves it. | Step Functions, Lambda | Deployed |
+| [Switchback](https://github.com/LouisCDev/switchback) | Tries a new release on 10% of traffic and undoes it automatically if it fails. | Step Functions, Lambda, GitHub Actions | Deployed |
+| [Driftwatch](https://github.com/LouisCDev/driftwatch) | Reports each morning when someone has changed cloud settings by hand. | CloudFormation, Lambda, SNS | Deployed |
+| [Nightshift](https://github.com/LouisCDev/nightshift) | Switches idle test environments off at night to save money. | ECS, EventBridge, Lambda | Deployed |
+| [Envctl](https://github.com/LouisCDev/envctl) | Gives every pull request its own temporary copy of the app, then deletes it. | Step Functions, CloudFormation | Deployed |
+| [Launchpad](https://github.com/LouisCDev/launchpad) | Designed to move one tested build through dev, staging and production, rolling back on failure. | ECS Fargate, ALB, Terraform | Validated in CI, not deployed |
 
 Every project has a case study with its architecture diagram at [louisl.dev](https://louisl.dev/all-projects).
 
