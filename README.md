@@ -106,6 +106,30 @@ A read-only CLI and weekly Lambda that reports missing MFA, open admin ports, pu
 
 ---
 
+### [Citadel: an enterprise web application platform](https://github.com/LouisCDev/citadel)
+
+WAF, load balancer, auto scaling, Ansible, Docker, Jenkins, Prometheus, Grafana, RDS and Lambda, in Terraform. Built and tested in CI; not deployed to AWS.
+
+<a href="https://louisl.dev/citadel">
+  <img src="https://louisl.dev/assets/img/projects/citadel-architecture.webp" alt="citadel architecture on AWS" width="100%" />
+</a>
+
+[Code](https://github.com/LouisCDev/citadel) · [Case study](https://louisl.dev/citadel)
+
+---
+
+### [Armada: microservices on Amazon EKS](https://github.com/LouisCDev/armada)
+
+Helm, ALB and WAF, autoscaling, network policies, Pod Identity, Jenkins, Prometheus and Grafana. Verified on Kubernetes in CI; not deployed to EKS.
+
+<a href="https://louisl.dev/armada">
+  <img src="https://louisl.dev/assets/img/projects/armada-architecture.webp" alt="armada architecture on AWS" width="100%" />
+</a>
+
+[Code](https://github.com/LouisCDev/armada) · [Case study](https://louisl.dev/armada)
+
+---
+
 ### [Keyturn: rotate a key without breaking anyone](https://github.com/LouisCDev/keyturn)
 
 Step Functions stages a new API key, proves the service accepts it, then promotes it while the old one keeps working for one more cycle.
