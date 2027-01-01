@@ -17,6 +17,14 @@
 
 ---
 
+## 👋 In 30 seconds
+
+- **What I do:** build software, then automate how it gets released and keep it running in the cloud.
+- **Looking for:** cloud infrastructure and DevOps roles, DC/Maryland/Virginia or remote.
+- **Proof:** [live status page](https://louisl.dev/status) · [project case studies](https://louisl.dev/all-projects) · [resume](https://louisl.dev/louisl-cv.pdf)
+
+---
+
 ## 📖 From Code to Cloud
 
 I build web applications and APIs, then automate how they ship and run: CI/CD pipelines, Terraform on **AWS**, monitoring and troubleshooting down to the hardware. When something breaks, I follow the evidence (logs, service events, telemetry) until I find the actual cause.
@@ -53,7 +61,7 @@ I build web applications and APIs, then automate how they ship and run: CI/CD pi
 | **Plan and code** | Git workflows, branches and pull requests |
 | **Build** | Compile, package and containerise |
 | **Test** | Unit and integration tests, linting and configuration validation |
-| **Secure** | Dependency and image scanning, secrets kept out of code |
+| **Secure** | Container image scanning, least-privilege IAM, secrets kept out of code |
 | **Release** | Versioned, immutable artifacts in a registry |
 | **Deploy** | Automated rollouts with health checks and rollback |
 | **Operate and monitor** | Logs, metrics, alarms and troubleshooting, fed back into the next change |
@@ -98,99 +106,23 @@ Events are queued, retried with exponential backoff, dead-lettered when they can
 
 ---
 
-### [AWS Sweep: account security and cost checks](https://github.com/LouisCDev/aws-sweep)
+### More projects
 
-A read-only CLI and weekly Lambda that reports missing MFA, open admin ports, public access settings, old keys and unused resources.
+| Project | In plain English | Built with |
+| --- | --- | --- |
+| [AWS Sweep](https://github.com/LouisCDev/aws-sweep) | Checks an AWS account for risky settings and forgotten resources that cost money. | Node.js, Lambda, IAM |
+| [Citadel](https://github.com/LouisCDev/citadel) | A help desk web app with the security, scaling and monitoring a large company expects. | EC2, Ansible, Jenkins, Prometheus (not deployed) |
+| [Armada](https://github.com/LouisCDev/armada) | An ordering system split into small services that scale and stay isolated from each other. | EKS, Helm, Jenkins, Grafana (not deployed) |
+| [Keyturn](https://github.com/LouisCDev/keyturn) | Changes a secret API key on a schedule without breaking anyone who uses it. | Step Functions, Parameter Store |
+| [Doorstop](https://github.com/LouisCDev/doorstop) | Finds remote login ports left open to the whole internet and closes them. | Lambda, EventBridge, EC2 |
+| [Signoff](https://github.com/LouisCDev/signoff) | Holds an infrastructure change until a person approves it. | Step Functions, Lambda |
+| [Switchback](https://github.com/LouisCDev/switchback) | Tries a new release on 10% of traffic and undoes it automatically if it fails. | Step Functions, Lambda, GitHub Actions |
+| [Driftwatch](https://github.com/LouisCDev/driftwatch) | Reports each morning when someone has changed cloud settings by hand. | CloudFormation, Lambda, SNS |
+| [Nightshift](https://github.com/LouisCDev/nightshift) | Switches idle test environments off at night to save money. | ECS, EventBridge, Lambda |
+| [Envctl](https://github.com/LouisCDev/envctl) | Gives every pull request its own temporary copy of the app, then deletes it. | Step Functions, CloudFormation |
+| [Launchpad](https://github.com/LouisCDev/launchpad) | Designed to move one tested build through dev, staging and production, rolling back on failure. | ECS Fargate, ALB, Terraform (not deployed) |
 
-[Code](https://github.com/LouisCDev/aws-sweep) · [Case study](https://louisl.dev/aws-sweep)
-
----
-
-### [Citadel: an enterprise web application platform](https://github.com/LouisCDev/citadel)
-
-WAF, load balancer, auto scaling, Ansible, Docker, Jenkins, Prometheus, Grafana, RDS and Lambda, in Terraform. Built and tested in CI; not deployed to AWS.
-
-<a href="https://louisl.dev/citadel">
-  <img src="https://louisl.dev/assets/img/projects/citadel-architecture.webp" alt="citadel architecture on AWS" width="100%" />
-</a>
-
-[Code](https://github.com/LouisCDev/citadel) · [Case study](https://louisl.dev/citadel)
-
----
-
-### [Armada: microservices on Amazon EKS](https://github.com/LouisCDev/armada)
-
-Helm, ALB and WAF, autoscaling, network policies, Pod Identity, Jenkins, Prometheus and Grafana. Verified on Kubernetes in CI; not deployed to EKS.
-
-<a href="https://louisl.dev/armada">
-  <img src="https://louisl.dev/assets/img/projects/armada-architecture.webp" alt="armada architecture on AWS" width="100%" />
-</a>
-
-[Code](https://github.com/LouisCDev/armada) · [Case study](https://louisl.dev/armada)
-
----
-
-### [Keyturn: rotate a key without breaking anyone](https://github.com/LouisCDev/keyturn)
-
-Step Functions stages a new API key, proves the service accepts it, then promotes it while the old one keeps working for one more cycle.
-
-[Code](https://github.com/LouisCDev/keyturn) · [Case study](https://louisl.dev/keyturn)
-
----
-
-### [Doorstop: close ports that should never be open](https://github.com/LouisCDev/doorstop)
-
-Removes security group rules that expose SSH or RDP to the internet, every 15 minutes.
-
-[Code](https://github.com/LouisCDev/doorstop) · [Case study](https://louisl.dev/doorstop)
-
----
-
-### [Signoff: no change without a yes](https://github.com/LouisCDev/signoff)
-
-An infrastructure change waits on a Step Functions task token until someone approves it from an emailed link.
-
-[Code](https://github.com/LouisCDev/signoff) · [Case study](https://louisl.dev/signoff)
-
----
-
-### [Switchback: releases that undo themselves](https://github.com/LouisCDev/switchback)
-
-Canary releases for Lambda: smoke test, 10% of traffic, then promote or roll back. Step Functions, Terraform and GitHub OIDC.
-
-[Code](https://github.com/LouisCDev/switchback) · [Case study](https://louisl.dev/switchback)
-
----
-
-### [Driftwatch: catch changes made by hand](https://github.com/LouisCDev/driftwatch)
-
-Daily CloudFormation drift detection that emails exactly which properties differ.
-
-[Code](https://github.com/LouisCDev/driftwatch) · [Case study](https://louisl.dev/driftwatch)
-
----
-
-### [Nightshift: switch idle environments off](https://github.com/LouisCDev/nightshift)
-
-Scales tagged ECS services to zero on weekday evenings and restores them in the morning.
-
-[Code](https://github.com/LouisCDev/nightshift) · [Case study](https://louisl.dev/nightshift)
-
----
-
-### [Envctl: a temporary environment for every pull request](https://github.com/LouisCDev/envctl)
-
-Step Functions creates a CloudFormation stack per pull request or CLI request, then deletes it when the time limit passes or the pull request closes. Terraform, GitHub OIDC and permissions boundaries.
-
-[Code](https://github.com/LouisCDev/envctl) · [Case study](https://louisl.dev/envctl)
-
----
-
-### [Launchpad: dev, staging and prod on ECS Fargate](https://github.com/LouisCDev/launchpad)
-
-One image promoted by digest through three environments, with approvals and automatic rollback. Designed and validated, not deployed, because load balancers bill by the hour.
-
-[Code](https://github.com/LouisCDev/launchpad) · [Case study](https://louisl.dev/launchpad)
+Every project has a case study with its architecture diagram at [louisl.dev](https://louisl.dev/all-projects).
 
 ---
 
