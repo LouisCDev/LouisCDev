@@ -106,6 +106,30 @@ A read-only CLI and weekly Lambda that reports missing MFA, open admin ports, pu
 
 ---
 
+### [Keyturn: rotate a key without breaking anyone](https://github.com/LouisCDev/keyturn)
+
+Step Functions stages a new API key, proves the service accepts it, then promotes it while the old one keeps working for one more cycle.
+
+[Code](https://github.com/LouisCDev/keyturn) · [Case study](https://louisl.dev/keyturn)
+
+---
+
+### [Doorstop: close ports that should never be open](https://github.com/LouisCDev/doorstop)
+
+Removes security group rules that expose SSH or RDP to the internet, every 15 minutes.
+
+[Code](https://github.com/LouisCDev/doorstop) · [Case study](https://louisl.dev/doorstop)
+
+---
+
+### [Signoff: no change without a yes](https://github.com/LouisCDev/signoff)
+
+An infrastructure change waits on a Step Functions task token until someone approves it from an emailed link.
+
+[Code](https://github.com/LouisCDev/signoff) · [Case study](https://louisl.dev/signoff)
+
+---
+
 ### [Switchback: releases that undo themselves](https://github.com/LouisCDev/switchback)
 
 Canary releases for Lambda: smoke test, 10% of traffic, then promote or roll back. Step Functions, Terraform and GitHub OIDC.
