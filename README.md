@@ -108,6 +108,7 @@ A bot scores every new member, and a React panel shows them live so moderators c
 
 | Project | In plain English | Built with | Status |
 | --- | --- | --- | --- |
+| [Cadence](https://github.com/LouisCDev/cadence) | Turns any public GitHub repo's history into a song you can play, remix and export as MIDI. | React, Web Audio, Lambda, DynamoDB | Deployed |
 | [AWS Sweep](https://github.com/LouisCDev/aws-sweep) | Checks an AWS account for risky settings and forgotten resources that cost money. | Node.js, Lambda, IAM | Deployed |
 | [Citadel](https://github.com/LouisCDev/citadel) | A help desk web app with the security, scaling and monitoring a large company expects. | EC2, Ansible, Jenkins, Prometheus | Validated in CI, not deployed |
 | [Armada](https://github.com/LouisCDev/armada) | An ordering system split into small services that scale and stay isolated from each other. | EKS, Helm, Jenkins, Grafana | Validated in CI, not deployed |
