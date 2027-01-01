@@ -3,7 +3,7 @@
 
 # ⚡ Louis L.
 
-### ⚙️ DevOps and Full-Stack Engineer
+### ⚙️ Cloud Infrastructure & DevOps Engineer
 
 **Active Secret clearance · Open to new roles**
 
