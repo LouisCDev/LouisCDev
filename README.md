@@ -79,7 +79,7 @@ A bot scores every new member, and a React panel shows them live so moderators c
 A Lambda function checks my sites every 5 minutes, tracks 30-day availability against a 99.9% SLO and publishes a public status page.
 
 <a href="https://louisl.dev/pulse">
-  <img src="https://louisl.dev/assets/img/projects/cover-pulse.png?v=5" alt="Pulse: Scheduler, Lambda, DynamoDB and alerts" width="100%" />
+  <img src="https://louisl.dev/assets/img/projects/cover-pulse-v2.png?v=5" alt="Pulse: Scheduler, Lambda, DynamoDB and alerts" width="100%" />
 </a>
 
 [Live status](https://louisl.dev/status) · [Code](https://github.com/LouisCDev/pulse-monitor) · [Case study](https://louisl.dev/pulse)
@@ -91,7 +91,7 @@ A Lambda function checks my sites every 5 minutes, tracks 30-day availability ag
 Events are queued, retried with exponential backoff, dead-lettered when they cannot be delivered, and never processed twice. Lambda, SQS, DynamoDB and Terraform.
 
 <a href="https://louisl.dev/relay-demo">
-  <img src="https://louisl.dev/assets/img/projects/cover-relay.png" alt="Relay demo showing retries and a dead-lettered event" width="100%" />
+  <img src="https://louisl.dev/assets/img/projects/cover-relay-v2.png" alt="Relay demo showing retries and a dead-lettered event" width="100%" />
 </a>
 
 [Live demo](https://louisl.dev/relay-demo) · [Code](https://github.com/LouisCDev/relay) · [Case study](https://louisl.dev/relay)
